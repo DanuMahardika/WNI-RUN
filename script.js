@@ -23,7 +23,7 @@ const CONFIG = {
     fastFall: 3,            // tahan tombol bawah di udara -> jatuh lebih cepat
 
     // Nyawa & item kekuatan
-    hp: 3,                  // HP awal (3 kali kena baru kalah)
+    hp: 999,                  // HP awal (3 kali kena baru kalah)
     invulnTime: 1.6,        // detik kebal setelah terkena rintangan
     firstPower: 2200,       // jarak sebelum item kekuatan pertama muncul
     powerGap: [3800, 6500], // jarak antar item kekuatan (acak)
